@@ -1,6 +1,14 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-27",
   "books": [
+    {
+      "title": "The Psychobiotic Revolution: Mood, Food, and the New Science of the Gut-Brain Connection",
+      "authors": [
+        "John F. Cryan, Scott C. Anderson, Ted Dinan"
+      ],
+      "book_id": "e70188a4-3ade-4594-920d-211924064bc5",
+      "cover": "https://cdn.thestorygraph.com/uytfbk33hdxzno286hyw3akezyfs"
+    },
     {
       "title": "Pale Blue Dot: A Vision of the Human Future in Space",
       "authors": [
