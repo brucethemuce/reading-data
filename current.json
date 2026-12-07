@@ -1,14 +1,6 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-07",
   "books": [
-    {
-      "title": "The Psychobiotic Revolution: Mood, Food, and the New Science of the Gut-Brain Connection",
-      "authors": [
-        "John F. Cryan, Scott C. Anderson, Ted Dinan"
-      ],
-      "book_id": "e70188a4-3ade-4594-920d-211924064bc5",
-      "cover": "https://cdn.thestorygraph.com/uytfbk33hdxzno286hyw3akezyfs"
-    },
     {
       "title": "Pale Blue Dot: A Vision of the Human Future in Space",
       "authors": [
@@ -16,6 +8,22 @@
       ],
       "book_id": "045d39bd-8d78-4200-9edf-b54e77e9ea3a",
       "cover": "https://cdn.thestorygraph.com/x20rc3hcn3e3ooaao5hsf0yqw742"
+    },
+    {
+      "title": "The Wager: A Tale of Shipwreck, Mutiny, and Murder",
+      "authors": [
+        "David Grann"
+      ],
+      "book_id": "4e2161d3-6b7a-4692-a279-81369f1efbe9",
+      "cover": "https://cdn.thestorygraph.com/7z8ke8cqcjdqfhkktfr2fwvxketl"
+    },
+    {
+      "title": "The Psychobiotic Revolution: Mood, Food, and the New Science of the Gut-Brain Connection",
+      "authors": [
+        "John F. Cryan, Scott C. Anderson, Ted Dinan"
+      ],
+      "book_id": "e70188a4-3ade-4594-920d-211924064bc5",
+      "cover": "https://cdn.thestorygraph.com/uytfbk33hdxzno286hyw3akezyfs"
     },
     {
       "title": "The Hugo Award Showcase: 2010 Volume",
